@@ -1,0 +1,93 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.75in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{tabularx}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{titling}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+
+% tcolorbox styles
+\tcbset{
+  colframe=black,
+  colback=white,
+  arc=2mm,
+  boxrule=0.5pt,
+}
+
+\newtcolorbox{answerbox}[1][]{
+  width=2.4in,
+  height=0.6in,
+  valign=center,
+  halign=left,
+  #1
+}
+
+\newtcolorbox{workspace}[1][]{
+  width=\textwidth,
+  height=2.0in,
+  enhanced,
+  borderline={0.4pt}{0pt}{black},
+  interior style={white},
+  % light guide lines
+  overlay={%
+    \begin{scope}
+      \foreach \y in {0.35,0.75,1.15,1.55,1.95} {%
+        \draw[gray!40, line width=0.3pt] ([xshift=6mm]frame.west|-frame.south) ++(0,\y in)
+          -- ([xshift=-6mm]frame.east|-frame.south) ++(0,\y in);
+      }
+    \end{scope}
+  },
+  #1
+}
+
+\setlength{\parindent}{0pt}
+
+\pretitle{\vspace{-0.5em}\begin{center}\Large\bfseries}
+\posttitle{\end{center}\vspace{-0.25em}}
+\title{Quadratic Equations Worksheet}
+
+\begin{document}
+\maketitle
+
+\begin{tabularx}{\textwidth}{@{}lXr@{}}
+\textbf{Name:} \rule{2.6in}{0.4pt} & & \textbf{Date:} \rule{1.2in}{0.4pt} \\
+\end{tabularx}
+
+\vspace{0.6em}
+\textbf{Instructions.} Solve each quadratic equation. Show all work in the workspace. Write final answers in the \emph{Answer} box.
+
+\vspace{0.6em}
+\begin{enumerate}[label=\textbf{\arabic*)}, leftmargin=*, itemsep=1.15em]
+  \item \begin{tabularx}{\textwidth}{@{}Xr@{}}
+    $x^{2}+5x+6=0$ & \textbf{Answer:}\; \begin{answerbox}\end{answerbox}
+  \end{tabularx}
+  \begin{workspace}\end{workspace}
+
+  \item \begin{tabularx}{\textwidth}{@{}Xr@{}}
+    $2x^{2}-4x+1=0$ & \textbf{Answer:}\; \begin{answerbox}\end{answerbox}
+  \end{tabularx}
+  \begin{workspace}\end{workspace}
+
+  \item \begin{tabularx}{\textwidth}{@{}Xr@{}}
+    $-x^{2}+3x-2=0$ & \textbf{Answer:}\; \begin{answerbox}\end{answerbox}
+  \end{tabularx}
+  \begin{workspace}\end{workspace}
+
+  \item \begin{tabularx}{\textwidth}{@{}Xr@{}}
+    $3x^{2}+2x-5=0$ & \textbf{Answer:}\; \begin{answerbox}\end{answerbox}
+  \end{tabularx}
+  \begin{workspace}\end{workspace}
+
+  \item \begin{tabularx}{\textwidth}{@{}Xr@{}}
+    $x^{2}-x-12=0$ & \textbf{Answer:}\; \begin{answerbox}\end{answerbox}
+  \end{tabularx}
+  \begin{workspace}\end{workspace}
+\end{enumerate}
+
+\vfill
+{\footnotesize You may factor, complete the square, or use the quadratic formula.}
+
+\end{document}
